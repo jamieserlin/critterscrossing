@@ -1,0 +1,5 @@
+D:/critterscrossing/out/build/x64-debug/CMakeFiles/edit_cache.dir
+D:/critterscrossing/out/build/x64-debug/CMakeFiles/rebuild_cache.dir
+D:/critterscrossing/out/build/x64-debug/critterscrossing/CMakeFiles/critterscrossing.dir
+D:/critterscrossing/out/build/x64-debug/critterscrossing/CMakeFiles/edit_cache.dir
+D:/critterscrossing/out/build/x64-debug/critterscrossing/CMakeFiles/rebuild_cache.dir
